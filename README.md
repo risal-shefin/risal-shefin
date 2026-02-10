@@ -1,7 +1,7 @@
 # Hi, I'm Risal Shahriar Shefin 👋
 
 🎓 MS in Computer Science @ Wake Forest University, USA <br>
-💻 Software Engineer | Reinforcement Learning Researcher  <br>
+💻 Software Engineer | Researcher  <br>
 🏆 ICPC World Finalist (2021, 2022) | Codeforces Master (2108)
 
 I have experience in **software engineering**, **reinforcement learning**, and **algorithmic problem solving**.  
@@ -13,7 +13,7 @@ Currently, I am a **Graduate Research Assistant** focusing on **explainability a
 - Reinforcement Learning
 - Multi-Agent Systems
 - Intelligent Systems
-- Explinable and Trustworthy AI
+- Explainable and Trustworthy AI
 
 ---
 
@@ -37,11 +37,11 @@ Currently, I am a **Graduate Research Assistant** focusing on **explainability a
 
 ## 🛠️ Technical Skills
 
-**Languages:** C++, C#, Python, JavaScript  
-**Frameworks:** ASP.NET Core, Angular, SignalR, PyTorch  
-**Databases & Cloud:** MSSQL, Azure  
-**ML:** Deep Learning, Reinforcement Learning, LLM fine-tuning (Hugging Face, Unsloth)  
-**CS Foundations:** Algorithms, Data Structures, Computer Networks, Operating Systems
+- **Languages:** C++, C#, Python, JavaScript  
+- **Frameworks:** ASP.NET Core, Angular, SignalR, PyTorch  
+- **Databases & Cloud:** MSSQL, Azure  
+- **ML:** Deep Learning, Reinforcement Learning, LLM fine-tuning (Hugging Face, Unsloth)  
+- **CS Foundations:** Algorithms, Data Structures, Computer Networks, Operating Systems
 
 ---
 
